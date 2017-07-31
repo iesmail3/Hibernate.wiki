@@ -60,10 +60,15 @@ What you need to know is that since we have a bidirectional relationship, this m
 To persist all the objects correctly you’ll need to follow these generic steps:
 
 Instantiate/Load parent object
+
 Instantiate/Load child objects
+
 Set the parent object in the child objects
+
 Create a collection of child objects
+
 Set the collection of child objects on the parent
+
 Save the parent.
 
 https://howtoprogramwithjava.com/hibernate-onetomany-bidirectional-relationship/
